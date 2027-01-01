@@ -1,0 +1,16 @@
+# ไฟล์ที่สร้างตอน build
+*.exe
+p*/
+dist/
+# ข้อมูลของผู้ใช้ ไม่ควรขึ้น GitHub
+Data/
+Data-KaraokeMV/
+Songs/
+settings.json
+screen.json
+*.log
+# เครื่องมือทดสอบและไฟล์ชั่วคราว
+*.test
+*.tmp
+.DS_Store
+Thumbs.db

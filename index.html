@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karaoke MV เลือกเพลง</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{--z:1.2;--bg:#140f1c;--panel:#1d1628;--line:#33283f;--ink:#f3edf7;--dim:#a99bb8;--gold:#ffb627;--rose:#ff5d73;--sel:#2c2139}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:calc(16px*var(--z))/1.6 "Leelawadee UI","Noto Sans Thai",Loma,Tahoma,sans-serif;display:grid;grid-template:auto 1fr auto/minmax(0,1fr) calc(300px*var(--z));overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+button:hover{border-color:var(--dim)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+button:disabled{opacity:.4;cursor:default}
+header{grid-column:1/-1;display:flex;gap:12px;padding:14px 18px;align-items:center;border-bottom:1px solid var(--line)}
+#q{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 16px;font-size:calc(21px*var(--z))}
+#q::placeholder{color:var(--dim)}
+#count{color:var(--dim);white-space:nowrap}
+#chip{background:var(--sel);border-color:var(--gold);max-width:240px;overflow:hidden;text-overflow:ellipsis}
+main{overflow-y:auto;min-height:0}
+.row{display:grid;grid-template-columns:calc(80px*var(--z)) minmax(0,1.4fr) minmax(0,1fr) calc(186px*var(--z));gap:14px;align-items:center;padding:7px 18px;border-left:4px solid transparent;cursor:pointer;min-height:48px}
+.row.sel{background:var(--sel);border-left-color:var(--gold)}
+.code{color:var(--dim);font-variant-numeric:tabular-nums;font-size:calc(14px*var(--z))}
+.t,.a{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.t{font-size:calc(18px*var(--z))}
+.a{color:var(--dim);justify-self:start;max-width:100%}
+.a:hover{color:var(--gold);text-decoration:underline}
+.acts{display:flex;gap:6px;justify-content:flex-end;visibility:hidden}
+.row:hover .acts,.row.sel .acts{visibility:visible}
+.acts button{padding:1px 9px;font-size:calc(14px*var(--z))}
+.msg{padding:48px 24px;color:var(--dim);max-width:640px}
+.msg b{color:var(--ink);font-size:calc(20px*var(--z));display:block;margin-bottom:6px}
+code{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:2px 8px;user-select:all;font-family:Consolas,monospace;color:var(--ink)}
+aside{border-left:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;min-height:0}
+aside h2{font-size:calc(16px*var(--z));margin:0;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+aside h2 button{font-size:calc(14px*var(--z));font-weight:400;padding:1px 10px}
+#queue{overflow-y:auto;flex:1;margin:0;padding:0;list-style:none}
+#queue li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:6px;padding:8px 10px 8px 16px;border-top:1px solid var(--line);align-items:center}
+#queue li>span{color:var(--gold);font-variant-numeric:tabular-nums}
+#queue .t{font-size:calc(16px*var(--z))}#queue .a{font-size:calc(14px*var(--z))}
+#queue button{padding:0 7px;border-color:transparent;color:var(--dim)}
+#queue button:hover{color:var(--ink);border-color:var(--line)}
+#queue p{padding:8px 16px;color:var(--dim)}
+footer{grid-column:1/-1;border-top:1px solid var(--line);padding:12px 18px 14px;display:grid;gap:8px}
+/* ชื่อเพลงถูกปาดสีตามเวลาเพลง เหมือนเนื้อร้องคาราโอเกะ */
+#now{display:flex;align-items:baseline;gap:16px;min-width:0}
+#nt{font-size:calc(32px*var(--z));line-height:1.5;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:linear-gradient(90deg,var(--gold) var(--p,0%),var(--ink) var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+#na{color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+#time{color:var(--dim);font-variant-numeric:tabular-nums}
+#seek{width:100%;accent-color:var(--gold);margin:0;height:16px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.g{display:flex;align-items:center;gap:6px}
+.g label{color:var(--dim)}
+.g output{min-width:46px;text-align:center;font-variant-numeric:tabular-nums}
+.on{background:var(--gold);color:#140f1c;border-color:var(--gold)}
+#vol{accent-color:var(--gold);width:120px}
+#toast{position:fixed;left:50%;bottom:190px;transform:translateX(-50%);background:var(--rose);color:#1c060a;padding:8px 18px;border-radius:8px;display:none}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;width:min(760px,94vw);padding:22px}
+dialog::backdrop{background:#000a}
+dialog h2{margin:0 0 12px;font-size:calc(20px*var(--z))}
+dialog .f{display:grid;gap:4px;margin-bottom:16px}
+dialog textarea{font:inherit;color:inherit;resize:vertical}dialog small{color:var(--dim);font-size:calc(14px*var(--z))}dialog .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}dialog .r{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+dialog{max-height:94vh;overflow-y:auto}
+dialog input:not([type=file]),dialog select,dialog textarea{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 10px;width:100%}
+dialog table{width:100%;font-size:calc(14px*var(--z));color:var(--dim)}dialog td:first-child{color:var(--ink);width:120px}
+dialog .end{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+@media(max-width:820px){body{grid-template-columns:minmax(0,1fr) 250px}.row{grid-template-columns:70px minmax(0,1fr) calc(186px*var(--z))}.row .a{display:none}}
+</style></head><body>
+<header><input id="q" autocomplete="off" spellcheck="false" placeholder="พิมพ์ชื่อเพลง ศิลปิน หรือรหัสเพลง" aria-label="ค้นหาเพลง" autofocus>
+<button id="chip" hidden></button><span id="count"></span><button id="dupb" hidden></button><button id="newb">เพลงใหม่</button><button id="upd">อัปเดตเพลง</button><button id="cfg">ตั้งค่า</button></header>
+<main id="list"></main>
+<aside><h2><span id="qh">คิวเพลง</span><button data-act="clear">ล้างคิว</button></h2><ul id="queue"></ul></aside>
+<footer>
+<div id="now"><div id="nt"></div><div id="na"></div><div id="time"></div></div>
+<input id="seek" type="range" min="0" max="1000" value="0" aria-label="ตำแหน่งเพลง">
+<div class="ctl">
+<div class="g"><button data-act="restart" title="Home">เริ่มใหม่</button><button data-act="toggle" id="pp" title="F5 / F6">เล่น</button><button data-act="next" title="End">จบเพลง</button></div>
+<div class="g"><label>เสียงร้อง</label><button data-act="music" title="*">ปิด</button><button data-act="vocalon" title="*">เปิด</button><button data-act="stereo">ต้นฉบับ</button><button data-act="swap" id="swap" title="ใช้เมื่อกดปิดแล้วยังได้ยินเสียงร้อง โปรแกรมจะจำไว้ให้เพลงนี้">สลับช่อง</button></div>
+<div class="g"><label>คีย์</label><button data-act="key-" title="Delete">−</button><output id="key">0</output><button data-act="key+" title="Insert">+</button></div>
+<div class="g"><label>ความเร็ว</label><button data-act="tempo-" title="Page Down">−</button><output id="tempo">100%</output><button data-act="tempo+" title="Page Up">+</button></div>
+<div class="g"><label for="vol">ระดับเสียง</label><input id="vol" type="range" min="0" max="130" step="5"><output id="volo"></output></div>
+<div class="g"><button data-act="full" id="full">เต็มจอ</button></div>
+</div></footer>
+<div id="toast" role="status"></div>
+<dialog id="dlg"><h2>ตั้งค่า</h2><small id="about" style="display:block;opacity:.7;margin:-8px 0 12px"></small>
+<div class="f"><label for="mode">โหมดจอ</label><select id="mode"><option value="0">จอเดียว เลือกเพลงทับบนวิดีโอ</option><option value="1">แยก 2 จอ</option></select></div>
+<div class="two"><div class="f"><label for="screen">จอเล่นวิดีโอ</label><select id="screen"></select></div>
+<div class="f" id="cf"><label for="ctl">จอเลือกเพลง</label><select id="ctl"></select></div></div>
+<div class="f" id="sf"><div><button id="swapsc">สลับสองจอ</button></div></div>
+<div class="f"><label for="ts">ขนาดตัวหนังสือ</label><select id="ts"><option value="0">ปกติ</option><option value="1">ใหญ่</option><option value="2">ใหญ่มาก</option></select></div>
+<div class="f"><label for="bg">ภาพพื้นหลังตอนไม่ได้เล่นเพลง</label><div class="r"><button id="bgb" class="on">เลือกรูปหรือวิดีโอ</button><button id="bgd">ใช้ภาพเดิม</button><input id="bg" type="file" accept="image/*,video/*,.dat,.wmv,.avi,.mpg" hidden></div></div>
+<div class="f"><label for="fold">โฟลเดอร์เพลง</label><textarea id="fold" rows="2" spellcheck="false"></textarea><small>Songs\VIDEO คือโฟลเดอร์ที่อยู่ข้างโปรแกรม ยกไปเครื่องไหนก็ใช้ได้ ถ้าจะใช้เพลงจากที่อื่นด้วย ให้พิมพ์ path เต็มเพิ่มอีกบรรทัด</small><div class="r"><button id="foldb">บันทึกและอัปเดตรายชื่อเพลง</button><button id="foldl">ใช้เฉพาะเพลงข้างโปรแกรม</button></div></div>
+<div class="f"><label for="auto">ค้นหาเพลงใหม่เองทุกครั้งที่เปิดโปรแกรม</label><select id="auto"><option value="1">เปิด</option><option value="0">ปิด กด F9 เอง</option></select></div>
+<div class="f"><label>ที่เก็บรายชื่อเพลงและการตั้งค่า (อยู่ข้างโปรแกรม)</label><div class="r"><code id="dd" style="white-space:normal;word-break:break-all"></code><button id="ddo">เปิดโฟลเดอร์</button></div></div>
+<div class="end"><button id="ok" class="on">เสร็จแล้ว</button></div></dialog>
+<dialog id="ed"><h2>แก้ไขข้อมูลเพลง</h2>
+<div class="f"><label for="et">ชื่อเพลง</label><input id="et"></div><div class="f"><label for="ea">ศิลปิน</label><input id="ea"></div>
+<div class="two"><div class="f"><label for="ec">รหัสเพลง</label><input id="ec"></div><div class="f"><label for="ev">เสียงร้องอยู่ที่</label><select id="ev"><option value="RIGHT">ช่องขวา</option><option value="LEFT">ช่องซ้าย</option><option value="NONE">ไม่แยกช่อง</option></select></div></div>
+<div class="end"><button id="ex">ยกเลิก</button><button id="es" class="on">บันทึก</button></div></dialog>
+<script>
+const $=i=>document.getElementById(i),list=$('list');let S={queue:[]},songs=[],total=0,sel=0,artist='',tok=0,busy=false,lastToast=null,lastKey='',drag=false,isNew=false,isDup=false,openN=null,editing=null;
+const send=(act,v=0,x={})=>fetch('/do',{method:'POST',headers:{'X-KMV':'1','Content-Type':'application/json'},body:JSON.stringify({act,v:+v,...x})});
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+async function search(more){
+  if(more&&(busy||songs.length>=total))return;const my=++tok;busy=true;
+  try{const r=await(await fetch('/search?'+new URLSearchParams({q:$('q').value,artist,new:isNew?1:'',dup:isDup?1:'',off:more?songs.length:0}))).json();
+  if(my!==tok)return;if(!more){songs=[];sel=0;list.scrollTop=0}total=r.total;songs=songs.concat(r.songs||[]);draw(more);}
+  finally{if(my===tok)busy=false}}
+function msg(h,...n){const d=el('div','msg');d.append(el('b','',h),...n);list.replaceChildren(d)}
+function draw(more){
+  $('count').textContent=S.loading?'':total.toLocaleString()+' เพลง';$('chip').hidden=!artist;$('chip').textContent=artist+'  ✕';
+  if(!S.mpvFound&&S.mpvFound!==undefined){const b=el('button','on','ติดตั้งแล้ว ตรวจอีกครั้ง');b.onclick=()=>send('recheck');
+    const p=el('p');p.append('เปิด Command Prompt แล้ววางคำสั่งนี้ ',el('code','','winget install -e --id shinchiro.mpv'));
+    return msg('ยังไม่มีตัวเล่นวิดีโอ mpv',p,el('p','','หรือวางไฟล์ mpv.exe ไว้ในโฟลเดอร์เดียวกับโปรแกรมนี้'),b)}
+  if(S.loading)return msg(S.progress||'กำลังอ่านรายชื่อเพลง','สร้างรายชื่อครั้งแรกอาจใช้เวลาหลายนาทีถ้าเพลงอยู่ในฮาร์ดดิสก์จานหมุน');
+  if(S.libError){const b=el('button','on','เปิดโฟลเดอร์เพลง'),c=el('button','','อัปเดตเพลง'),r=el('p');b.onclick=()=>send('opensongs');c.onclick=()=>send('update');r.append(b,' ',c);
+    const none=S.libError.startsWith('ยังไม่มีเพลง');return none?msg('ยังไม่มีเพลง',el('p','','วาง .snf กับวิดีโอชื่อเดียวกันในโฟลเดอร์ '+S.showFolders.join(', ')+' แล้วกดอัปเดตเพลง'),r):msg('เปิดโฟลเดอร์เพลงไม่ได้',S.libError+' กดตั้งค่าเพื่อเลือกโฟลเดอร์ที่ถูกต้อง')}
+  if(!songs.length&&isDup)return msg('ไม่มีรหัสซ้ำแล้ว','กดปุ่มรหัสซ้ำอีกครั้งเพื่อกลับไปรายชื่อเพลงทั้งหมด');
+  if(!songs.length&&isNew)return msg('ยังไม่มีเพลงใหม่','วางไฟล์วิดีโอในโฟลเดอร์เพลง แล้วกดอัปเดตเพลง');
+  if(!songs.length)return msg('ไม่พบเพลงนี้','ลองพิมพ์แค่บางส่วนของชื่อเพลงหรือชื่อศิลปิน');
+  const from=more?list.querySelectorAll('.row').length:0,f=document.createDocumentFragment();
+  songs.slice(from).forEach((s,k)=>{const i=from+k,r=el('div','row'+(i===sel?' sel':''));
+    const a=el('span','a',s.artist);a.onclick=e=>{e.stopPropagation();if(s.artist){artist=s.artist;setNew(false);$('q').value='';search()}};
+    const x=el('div','acts'),b1=el('button','','แทรก'),b2=el('button','','เล่นเลย'),b3=el('button','','แก้ไข');b3.tabIndex=-1;b3.onclick=e=>{e.stopPropagation();edit(s)};
+    b1.onclick=e=>{e.stopPropagation();add(i,'first')};b2.onclick=e=>{e.stopPropagation();add(i,'now')};
+    b1.title='ให้เป็นเพลงถัดไป';b2.title='ตัดเพลงที่กำลังเล่น';b1.tabIndex=b2.tabIndex=-1;x.append(b1,b2,b3);
+    r.append(el('span','code',s.code),s.path?withPath(s):el('span','t',s.title),a,x);r.onclick=()=>pick(i);r.ondblclick=()=>add(i,'');f.append(r)});
+  more?list.append(f):list.replaceChildren(f)}
+function withPath(s){const d=el('div','t',s.title),p=el('small','',s.path.split(/[\\/]/).slice(-3).join(' \\ '));p.style.cssText='display:block;color:var(--dim);font-size:calc(13px*var(--z));overflow:hidden;text-overflow:ellipsis';d.append(p);d.title=s.path;return d}
+function pick(i){const r=list.querySelectorAll('.row');if(!r.length)return;r[sel]?.classList.remove('sel');sel=Math.max(0,Math.min(i,r.length-1));r[sel].classList.add('sel');r[sel].scrollIntoView({block:'nearest'});if(sel>r.length-10)search(true)}
+function add(i,mode){const s=songs[i];if(s&&list.querySelector('.row')){send('add',s.id,{mode,s:s.code});$('q').select()}}
+list.onscroll=()=>{if(list.scrollTop+list.clientHeight>list.scrollHeight-600)search(true)};
+let deb;$('q').oninput=()=>{setNew(false);clearTimeout(deb);deb=setTimeout(()=>search(),90)};
+$('chip').onclick=()=>{artist='';search();$('q').focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(b){send(b.dataset.act,b.dataset.v||0);if(!$('dlg').open&&!$('ed').open)$('q').focus()}});
+const K={Home:'restart',End:'next',Insert:'key+',Delete:'key-',PageUp:'tempo+',PageDown:'tempo-','*':'vocal',F3:'vocal',F9:'update',F5:'play',F6:'pause'};
+addEventListener('keydown',async e=>{
+  if($('dlg').open||$('ed').open)return;if(e.ctrlKey||e.altKey||e.metaKey){return}
+  if(K[e.key]){e.preventDefault();send(K[e.key]);return}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(e.target.type==='range')return;e.preventDefault();pick(sel+(e.key==='ArrowDown'?1:-1));return}
+  if(e.key==='Enter'){if(e.target.tagName==='BUTTON')return;e.preventDefault();if(e.repeat)return;clearTimeout(deb);await search0();add(sel,e.shiftKey?'first':'');return}
+  if(e.key==='Escape'){$('q').value='';artist='';setNew(false);search();return}
+  if(e.key.length===1&&e.key!==' '&&document.activeElement!==$('q')){$('q').focus()}});
+let shown='';const _s=search;async function search0(){const k=$('q').value+'\0'+artist;if(k!==shown){await _s()}}
+search=async m=>{shown=$('q').value+'\0'+artist;return _s(m)};
+document.querySelector('footer').addEventListener('wheel',e=>send(e.deltaY<0?'vol+':'vol-'),{passive:true});
+$('seek').oninput=()=>{drag=true};$('seek').onchange=()=>{drag=false;if(S.now)send('seek',$('seek').value/1000*S.dur)};
+$('vol').oninput=()=>send('vol',$('vol').value);
+function setNew(v,d=false){isNew=v;isDup=d;$('newb').classList.toggle('on',v);$('dupb').classList.toggle('on',d)}
+$('dupb').onclick=()=>{$('q').value='';artist='';setNew(false,!isDup);search();$('q').focus()};
+$('newb').onclick=()=>{$('q').value='';artist='';setNew(!isNew);search();$('q').focus()};
+$('upd').onclick=()=>{send('update');$('q').focus()};
+const say=t=>{$('toast').textContent=t;$('toast').style.display='block';clearTimeout(say.t);say.t=setTimeout(()=>$('toast').style.display='none',6000)};
+const ask=async(r,done)=>{r=await r;if(r.ok){done&&done()}else say(await r.text())};
+let mk='';function mons(){const k=JSON.stringify([S.mons,S.dual,S.screen,S.ctlScreen,S.textSize,S.hasBg]);if(k===mk)return;mk=k;const o=(s,auto)=>{const v=(S.mons||[]).map((m,i)=>{const e=el('option','',`จอที่ ${i+1} (${m.W}x${m.H})${m.Primary?' จอหลัก':''}`);e.value=i;return e});if(auto){const e=el('option','','อัตโนมัติ');e.value=-1;v.unshift(e)}s.replaceChildren(...v)};
+  o($('screen'),!S.dual);o($('ctl'));$('screen').value=S.screen;$('ctl').value=S.ctlScreen;$('mode').value=S.dual?1:0;$('cf').hidden=$('sf').hidden=!S.dual;$('ts').value=S.textSize;$('bgd').disabled=!S.hasBg}
+$('ddo').onclick=()=>send('opendata');$('auto').onchange=()=>{if(+$('auto').value!==+S.auto)send('auto')};
+function openCfg(){if($('dlg').open)return;$('about').textContent='KaraokeMV '+S.version+'  ·  '+S.license+' License  ·  โดย '+S.author+'  ·  '+S.url;$('dd').textContent=S.dataDir;$('auto').value=S.auto?1:0;mons();$('fold').value=S.showFolders.join('\n');$('dlg').showModal()}
+$('cfg').onclick=openCfg;$('ok').onclick=()=>$('dlg').close();
+$('mode').onchange=()=>{if(+$('mode').value!==+S.dual)send('dual').then(mons)};$('screen').onchange=()=>send('screen',$('screen').value);$('ctl').onchange=()=>send('ctl',$('ctl').value);$('swapsc').onclick=()=>send('swapscreens');
+$('ts').onchange=()=>send('text',$('ts').value);
+$('bgb').onclick=()=>$('bg').click();$('bgd').onclick=()=>send('bgdefault');
+$('bg').onchange=()=>{const f=$('bg').files[0];$('bg').value='';if(f)ask(fetch('/background?name='+encodeURIComponent(f.name),{method:'POST',headers:{'X-KMV':'1'},body:f}),()=>say('เปลี่ยนพื้นหลังแล้ว'))};
+$('foldl').onclick=()=>{$('fold').value='Songs\\VIDEO';$('foldb').click()};
+$('foldb').onclick=()=>ask(send('folders',0,{folders:$('fold').value.split('\n')}),()=>$('dlg').close());
+function edit(s){editing=s;$('et').value=s.title;$('ea').value=s.artist;$('ec').value=s.code;$('ev').value=['LEFT','NONE'].includes(s.vocal)?s.vocal:'RIGHT';$('ed').showModal();$('et').select()}
+$('ex').onclick=()=>$('ed').close();
+$('es').onclick=()=>ask(send('edit',editing.id,{s:editing.code,title:$('et').value,artist:$('ea').value,code:$('ec').value,vocal:$('ev').value}),()=>$('ed').close());
+$('ed').onkeydown=e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();$('es').click()}};
+function render(){
+  document.documentElement.style.setProperty('--z',[1,1.2,1.45][S.textSize]||1.2);$('upd').textContent=S.updating?(S.progress||'กำลังค้นหา…'):'อัปเดตเพลง';$('upd').disabled=S.updating;$('dupb').hidden=!S.dups&&!isDup;$('dupb').textContent='รหัสซ้ำ '+S.dups;if($('dlg').open)mons();
+  if(openN===null?location.hash==='#settings':S.openSettings>openN)openCfg();openN=S.openSettings;
+  const n=S.now&&S.now.song,f=S.dur?Math.min(1,S.pos/S.dur):0;
+  $('nt').textContent=n?n.title:'ยังไม่ได้เล่นเพลง';$('na').textContent=n?n.artist:'พิมพ์ชื่อเพลงแล้วกด Enter';
+  $('nt').style.setProperty('--p',f*100+'%');$('time').textContent=n?mm(S.pos)+' / '+mm(S.dur):'';
+  if(!drag)$('seek').value=f*1000;$('seek').disabled=!n;
+  $('pp').textContent=n&&!S.paused?'หยุดชั่วคราว':'เล่น';$('key').textContent=(S.key>0?'+':'')+S.key;$('tempo').textContent=S.tempo+'%';
+  if(document.activeElement!==$('vol'))$('vol').value=S.volume;$('volo').textContent=S.volume;$('full').classList.toggle('on',S.full);
+  for(const[a,m]of[['music','music'],['vocalon','vocal'],['stereo','stereo']])document.querySelector(`[data-act="${a}"]`).classList.toggle('on',S.audio===m);
+  $('swap').classList.toggle('on',S.swapped);$('swap').disabled=!n||S.audio==='stereo';
+  $('qh').textContent='คิวเพลง'+(S.queue.length?' '+S.queue.length:'');
+  const qk=S.queue.map(q=>q.qid).join();if(qk!==$('queue').dataset.k){$('queue').dataset.k=qk;
+    $('queue').replaceChildren(...(S.queue.length?S.queue.map((q,i)=>{const l=el('li'),d=el('div'),b=el('div');d.append(el('div','t',q.song.title),el('div','a',q.song.artist));
+      for(const[a,t,h]of[['up','▲','เลื่อนขึ้น'],['down','▼','เลื่อนลง'],['remove','✕','เอาออกจากคิว']]){const x=el('button','',t);x.dataset.act=a;x.dataset.v=q.qid;x.title=h;x.setAttribute('aria-label',h);b.append(x)}
+      b.style.whiteSpace='nowrap';l.append(el('span','',i+1),d,b);return l}):[el('p','','ยังไม่มีเพลงในคิว')]))}
+  if(lastToast!==null&&S.toastN>lastToast)say(S.toast);lastToast=S.toastN;
+  if(S.loading&&S.progress&&list.querySelector('.msg b'))list.querySelector('.msg b').textContent=S.progress;
+  const k=[S.loading,S.libError,S.total,S.mpvFound,S.gen].join();if(k!==lastKey){lastKey=k;search()}}
+const ev=new EventSource('/events');ev.onerror=()=>msg('โปรแกรมปิดอยู่','เปิด KaraokeMV.exe อีกครั้ง หน้านี้จะเชื่อมต่อเอง');ev.onopen=()=>{lastKey=''};ev.onmessage=e=>{S=JSON.parse(e.data);render()};
+</script></body></html>
